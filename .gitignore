@@ -3,6 +3,7 @@ node_modules/
 out/
 /docs/
 /reference/
+/.history/
 *.log
 .env*
 !.env.example
