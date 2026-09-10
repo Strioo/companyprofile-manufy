@@ -1,6 +1,7 @@
 "use client";
 
-import { Menu, Plus, X } from "lucide-react";
+import Image from "next/image";
+import { Menu, X } from "lucide-react";
 import { AnimatePresence, motion, useReducedMotion } from "motion/react";
 import { useEffect, useRef, useState } from "react";
 import { navigation } from "@/data/site";
@@ -32,7 +33,7 @@ export function SiteHeader() {
     <header className="site-header">
       <div className="header-inner">
         <a className="wordmark focus-ring" href="#home" aria-label="Manufy home">
-          <Plus className="wordmark-mark" size={30} strokeWidth={5} aria-hidden="true" />
+          <Image className="wordmark-logo" src="/Icons/logo.svg" alt="" width={32} height={32} priority />
           <span>Manufy</span>
         </a>
 

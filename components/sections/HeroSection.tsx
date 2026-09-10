@@ -35,7 +35,7 @@ export function HeroSection() {
       <motion.div className="hero-media" initial="hidden" animate="visible" variants={reduceMotion ? safe(heroWord) : imageReveal}>
         <div className="image-zoom">
           <Image
-            src="/images/manufy/hero-image-hd.jpg"
+            src="/images/hero-image-hd.jpg"
             alt="Manufacturing engineers reviewing a production plan on a factory floor"
             fill
             loading="eager"

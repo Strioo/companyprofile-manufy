@@ -13,19 +13,19 @@ export const stories: Story[] = [
     name: "Emily Davis",
     role: "CEO",
     company: "GreenTech Solutions",
-    image: "/images/manufy/customer-1.jpg",
+    image: "/images/customer-1.jpg",
     featured: true,
   },
   {
     id: "john-smith",
     name: "John Smith",
     role: "Operations Manager",
-    image: "/images/manufy/customer-2.jpg",
+    image: "/images/customer-2.jpg",
   },
   {
     id: "jane-doe",
     name: "Jane Doe",
     role: "Automotive Supplier",
-    image: "/images/manufy/customer-3.jpg",
+    image: "/images/customer-3.jpg",
   },
 ];

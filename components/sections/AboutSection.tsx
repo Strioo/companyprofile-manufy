@@ -4,10 +4,10 @@ import { Reveal } from "@/components/motion/Reveal";
 import { Eyebrow } from "@/components/ui/Eyebrow";
 
 const thumbnails = [
-  "/images/manufy/worker-2.jpg",
-  "/images/manufy/worker-3.jpg",
-  "/images/manufy/worker-4.jpg",
-  "/images/manufy/worker-5.jpg",
+  "/images/worker-2.jpg",
+  "/images/worker-3.jpg",
+  "/images/worker-4.jpg",
+  "/images/worker-5.jpg",
 ];
 
 export function AboutSection() {
@@ -38,7 +38,7 @@ export function AboutSection() {
       <div className="about-detail">
         <Reveal className="about-portrait image-zoom">
           <Image
-            src="/images/manufy/worker-1.jpg"
+            src="/images/worker-1.jpg"
             alt="Manufy engineer inspecting factory equipment"
             fill
             sizes="(max-width: 768px) 100vw, 42vw"

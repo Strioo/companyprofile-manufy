@@ -11,6 +11,9 @@ export const metadata: Metadata = {
   title: "Manufy | Manufacturing Built for Tomorrow",
   description:
     "Precision manufacturing, prototyping, fabrication, and assembly for ambitious industrial teams.",
+  icons: {
+    icon: "/Icons/logo.svg",
+  },
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {

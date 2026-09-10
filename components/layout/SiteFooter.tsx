@@ -1,6 +1,7 @@
 "use client";
 
 import { ArrowRight } from "lucide-react";
+import Image from "next/image";
 import { FormEvent, useState } from "react";
 import { navigation } from "@/data/site";
 
@@ -37,9 +38,15 @@ export function SiteFooter() {
       <div className="footer-display" aria-hidden="true">[MANUFACTURE]</div>
       <div className="footer-bottom">
         <div className="socials" aria-label="Social links">
-          <a href="#contact" aria-label="LinkedIn">in</a>
-          <a href="#contact" aria-label="X">X</a>
-          <a href="#contact" aria-label="Instagram">ig</a>
+          <a href="#contact" aria-label="LinkedIn">
+            <Image src="/Icons/linkeidn-icons.png" alt="" width={22} height={22} loading="eager" unoptimized />
+          </a>
+          <a href="#contact" aria-label="X">
+            <Image src="/Icons/x-icons.png" alt="" width={22} height={22} loading="eager" unoptimized />
+          </a>
+          <a href="#contact" aria-label="Instagram">
+            <Image src="/Icons/instagram-icons.png" alt="" width={22} height={22} loading="eager" unoptimized />
+          </a>
         </div>
         <p>© 2026 Manufy. All rights reserved.</p>
         <div className="legal-links">
