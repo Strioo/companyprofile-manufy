@@ -40,7 +40,6 @@ export function HeroSection() {
             fill
             loading="eager"
             fetchPriority="high"
-            unoptimized
             sizes="(max-width: 768px) 100vw, 1440px"
           />
         </div>

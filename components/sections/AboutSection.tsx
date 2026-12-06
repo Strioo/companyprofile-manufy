@@ -26,7 +26,6 @@ export function AboutSection() {
                 src={src}
                 alt={`Manufy manufacturing team member ${index + 1}`}
                 fill
-                unoptimized
                 sizes="(max-width: 767px) 70px, 112px"
               />
             </div>

@@ -13,10 +13,10 @@ export function ContactSection() {
         <Button href="#contact">Get in touch</Button>
       </Reveal>
       <Reveal className="contact-image contact-image-left image-zoom">
-        <Image src="/images/cta-1.jpg" alt="" fill unoptimized sizes="(max-width: 768px) 42vw, 285px" />
+        <Image src="/images/cta-1.jpg" alt="" fill sizes="(max-width: 768px) 42vw, 285px" />
       </Reveal>
       <Reveal className="contact-image contact-image-right image-zoom">
-        <Image src="/images/cta-3.jpg" alt="" fill unoptimized sizes="(max-width: 768px) 42vw, 285px" />
+        <Image src="/images/cta-3.jpg" alt="" fill sizes="(max-width: 768px) 42vw, 285px" />
       </Reveal>
     </section>
   );

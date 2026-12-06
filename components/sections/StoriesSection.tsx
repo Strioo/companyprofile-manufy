@@ -21,8 +21,6 @@ export function StoriesSection() {
                   src={story.image}
                   alt={`${story.name}, ${story.role}${story.company ? ` at ${story.company}` : ""}`}
                   fill
-                  loading="eager"
-                  unoptimized
                   sizes="(max-width: 767px) calc(100vw - 2rem), 33vw"
                 />
               </div>

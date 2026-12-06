@@ -35,7 +35,7 @@ export function SiteFooter() {
           <p className="form-message" role="status" aria-live="polite">{message}</p>
         </div>
       </div>
-      <div className="footer-display" aria-hidden="true">[MANUFACTURE]</div>
+      <div className="footer-display" aria-hidden="true" data-wordmark="[MANUFACTURE]" />
       <div className="footer-bottom">
         <div className="socials" aria-label="Social links">
           <a href="#contact" aria-label="LinkedIn">
